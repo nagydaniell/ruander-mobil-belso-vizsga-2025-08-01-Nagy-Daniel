@@ -1,0 +1,26 @@
+package com.example.ruander_mobil_belso_vizsga_2025_08_01_nagy_daniel.ui.component
+
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+
+@Composable
+fun CancelButton(
+    onClick: () -> Unit,
+    text: String = "Mégse",
+    modifier: Modifier = Modifier
+){
+    Button(
+        onClick = onClick,
+        colors = ButtonDefaults.buttonColors(
+            containerColor = Color(0xFFFF9800),
+            contentColor = Color.White
+        ),
+        modifier = modifier
+    ) {
+        Text(text)
+    }
+}
